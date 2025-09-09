@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Molisa Monono | Data Analyst Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="Molisa_Monono_DataAnalyst_CV.pdf" class="download-btn" download>📄 Download CV</a>
+  </nav>
+
+  <header>
+    <img src="molisa (2).jpg" alt="Molisa Monono" />
+    <h1>Molisa Nanyongo Monono</h1>
+    <p>Data Analyst | Excel | SQL | Power BI | Python</p>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I’m a highly motivated Business Data Analytics graduate with hands-on experience in real-world data projects and internships. With a strong command of Excel, SQL, Power BI, and Python, I’m passionate about translating raw data into powerful insights that support business decisions and public service delivery.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Excel (Advanced), SQL (Intermediate)</li>
+        <li>Power BI, Tableau, Google Data Studio</li>
+        <li>Python (pandas, matplotlib, seaborn)</li>
+        <li>DAX, Data Wrangling, Jupyter Notebooks</li>
+        <li>Data Storytelling & Dashboard Design</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <!-- Project 1: Global Unemployment -->
+      <div class="project">
+        <h3>Global Unemployment Data Analysis</h3>
+        <p>
+          This project delves into unemployment trends across the world using World Bank data. By leveraging Python and visual analytics, I uncovered long-term patterns and inequalities in job distribution. The project evaluates the global impact of economic events, particularly COVID-19, on employment.
+        </p>
+        <p><strong>Objectives:</strong></p>
+        <ul>
+          <li>Track global unemployment rate trends over time</li>
+          <li>Highlight disparities between nations</li>
+          <li>Quantify the effects of global disruptions</li>
+        </ul>
+        <p><strong>Key Insights:</strong></p>
+        <ul>
+          <li>Countries like Eswatini and South Africa consistently face severe unemployment (25%+)</li>
+          <li>Developed nations maintained low rates (<5%) despite global shocks</li>
+          <li>The 2020 pandemic caused a sharp spike in joblessness globally, with signs of recovery post-2021</li>
+        </ul>
+        <p><strong>Tools Used:</strong> Python (pandas, matplotlib, seaborn), Jupyter Notebook</p>
+        <p><strong>Repo:</strong> <a href="https://github.com/molisa25/Global-Unemployment-Rate-Analysis" target="_blank">GitHub</a></p>
+
+        <h4>Screenshots</h4>
+        <div class="gallery-grid">
+          <img src="unemployment1.png" alt="Unemployment Chart 1" onclick="openModal(this)" />
+          <img src="unemployment2.png" alt="Unemployment Chart 2" onclick="openModal(this)" />
+          <img src="unemployment3.png" alt="Unemployment Chart 3" onclick="openModal(this)" />
+          <img src="unemployment4.png" alt="Unemployment Chart 4" onclick="openModal(this)" />
+        </div>
+      </div>
+
+      <!-- Project 2: Northwind -->
+      <div class="project">
+        <h3>Northwind Sales Performance Analysis</h3>
+        <p>
+          Using real transactional data from the Northwind dataset, I created an interactive sales intelligence dashboard in Power BI. This project simulates how businesses can monitor profitability, identify best-performing products and customers, and make data-informed decisions.
+        </p>
+        <p><strong>Objectives:</strong></p>
+        <ul>
+          <li>Calculate total sales, top products, and revenue by country</li>
+          <li>Reveal seasonal and yearly sales trends</li>
+          <li>Communicate performance to business stakeholders via visual storytelling</li>
+        </ul>
+        <p><strong>Key Insights:</strong></p>
+        <ul>
+          <li>Total revenue reached $1.35 million</li>
+          <li>Côte de Blaye was the top-grossing product ($149K), with Germany as the top customer base ($245K)</li>
+          <li>Sales peaked in 1997 but dropped sharply afterward, signaling market shifts</li>
+        </ul>
+        <p><strong>Tools Used:</strong> SQL (PostgreSQL via pgAdmin), Power BI</p>
+        <p><strong>Repo:</strong> <a href="https://github.com/molisa25/Northwind-Sales-Analysis" target="_blank">GitHub</a></p>
+
+        <h4>Screenshot</h4>
+        <div class="gallery-grid">
+          <img src="norwind .png" alt="Northwind Dashboard" onclick="openModal(this)" />
+        </div>
+      </div>
+
+      <!-- Project 3: NHS -->
+      <div class="project">
+        <h3>NHS A&E Wait Times Dashboard (2004–2024)</h3>
+        <p>
+          This 20-year performance dashboard analyses NHS England’s A&E Type 1 department activity, using Power BI and Excel. It focuses on patient pressure, long waits, and service degradation over time. This is a real-world example of healthcare analytics used by policy professionals.
+        </p>
+        <p><strong>Objectives:</strong></p>
+        <ul>
+          <li>Monitor how demand and wait times have evolved</li>
+          <li>Compare system performance before, during, and after COVID-19</li>
+          <li>Highlight critical KPIs like 4-hour and 12-hour wait compliance</li>
+        </ul>
+        <p><strong>Key Insights:</strong></p>
+        <ul>
+          <li>4-hour target dropped from ~95% to ~53% (2004–2024)</li>
+          <li>12-hour breaches surged dramatically after 2019</li>
+          <li>COVID caused a temporary dip in attendances, but backlogs have grown significantly since</li>
+        </ul>
+        <p><strong>Tools Used:</strong> Excel (cleaning), Power BI, DAX</p>
+        <p><strong>Repo:</strong> <a href="https://github.com/molisa25/NHS-A-E-Analysis" target="_blank">GitHub</a></p>
+
+        <h4>Screenshot</h4>
+        <div class="gallery-grid">
+          <img src="nhs.png" alt="NHS Dashboard" onclick="openModal(this)" />
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" onclick="closeModal()">
+    <span class="close-btn">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" />
+  </div>
+
+  <footer id="contact">
+    <p>📞 <a href="tel:+447762232169">+44 0776 223 2169</a></p>
+    <p>✉️ <a href="mailto:molisamonono@gmail.com">molisamonono@gmail.com</a></p>
+    <p>🌐 <a href="https://github.com/molisa25" target="_blank">github.com/molisa25</a></p>
+    <p>🔗 <a href="https://www.linkedin.com/in/molisa-monono-aa4514261/" target="_blank" style="color:#fff;">linkedin.com/in/Molisa Monono</a></p>
+    <p>📍 Loughborough, UK</p>
+    <p style="margin-top:1rem; font-size:0.8rem;">&copy; 2025 Molisa Nanyongo Monono. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function openModal(imgElement) {
+      const modal = document.getElementById("lightbox");
+      const modalImg = document.getElementById("lightbox-img");
+      modal.style.display = "block";
+      modalImg.src = imgElement.src;
+    }
+
+    function closeModal() {
+      document.getElementById("lightbox").style.display = "none";
+    }
+  </script>
+
+  <!-- Back to Top -->
+<p class="back-to-top">
+  <a href="#top">⬆ Back to Top</a>
+</p>
+
+</body>
+</html>
+
